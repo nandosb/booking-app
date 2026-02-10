@@ -1,0 +1,10 @@
+.back-button {
+  background: none;
+  border: none;
+  color: var(--color-text);
+  cursor: pointer;
+  padding: var(--spacing-sm);
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+}

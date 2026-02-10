@@ -1,0 +1,46 @@
+.welcome-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xl);
+  text-align: center;
+}
+
+.welcome-step__greeting {
+  font-size: var(--font-size-xl);
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.welcome-step__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  width: 100%;
+  max-width: 280px;
+}
+
+.welcome-step__reserve-btn {
+  background: var(--color-button);
+  color: var(--color-button-text);
+  border: none;
+  border-radius: var(--border-radius-pill);
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  cursor: pointer;
+  box-shadow: var(--shadow-button);
+}
+
+.welcome-step__menu-btn {
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-button-outline);
+  border-radius: var(--border-radius-pill);
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+}

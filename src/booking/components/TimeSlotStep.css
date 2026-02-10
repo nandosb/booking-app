@@ -1,0 +1,54 @@
+.time-slot-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-lg);
+  text-align: center;
+}
+
+.time-slot-step__title {
+  font-size: var(--font-size-lg);
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.time-slot-step__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-sm);
+  width: 100%;
+  max-width: 340px;
+}
+
+.time-slot-step__slot-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  background: var(--color-button);
+  color: var(--color-button-text);
+  border: none;
+  border-radius: var(--border-radius-pill);
+  padding: var(--spacing-md);
+  font-family: var(--font-family);
+  cursor: pointer;
+  box-shadow: var(--shadow-button);
+}
+
+.time-slot-step__slot-btn--disabled {
+  background: transparent;
+  color: var(--color-disabled);
+  border: 1px solid var(--color-disabled);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.time-slot-step__time {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+}
+
+.time-slot-step__waitlist {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}

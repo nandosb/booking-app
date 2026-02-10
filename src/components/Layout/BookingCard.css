@@ -1,0 +1,16 @@
+.booking-card {
+  background: var(--color-surface);
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--spacing-lg);
+  width: 100%;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .booking-card {
+    max-width: 600px;
+  }
+}
