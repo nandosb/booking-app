@@ -1,0 +1,61 @@
+.booking-flow {
+  width: 100%;
+  max-width: var(--card-max-width);
+  min-height: 600px;
+  display: flex;
+  align-items: stretch;
+}
+
+.booking-flow__card {
+  width: 100%;
+  background: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  position: relative;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.booking-flow__step {
+  animation: fadeIn var(--transition-normal) forwards;
+}
+
+.booking-flow__step--forward {
+  animation: slideInFromRight var(--transition-normal) forwards;
+}
+
+.booking-flow__step--back {
+  animation: slideInFromLeft var(--transition-normal) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

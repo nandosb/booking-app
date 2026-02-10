@@ -1,0 +1,98 @@
+.time-slot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  padding-top: var(--space-lg);
+}
+
+.time-slot__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+}
+
+.time-slot__option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-md);
+  background: var(--color-pill-bg);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.time-slot__option:hover {
+  background: var(--color-hover-bg);
+  transform: scale(1.03);
+}
+
+.time-slot__option:active {
+  transform: scale(0.97);
+}
+
+.time-slot__option--selected {
+  background: var(--color-selected-bg);
+  color: var(--color-selected-text);
+}
+
+.time-slot__option--selected:hover {
+  background: var(--color-selected-bg);
+}
+
+.time-slot__empty {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  padding: var(--space-xl);
+}
+
+.time-slot__waitlist {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--color-waitlist-bg);
+  border-radius: var(--radius-lg);
+}
+
+.time-slot__waitlist-title {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.time-slot__adjacent {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.time-slot__adjacent-date {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  min-width: 60px;
+}
+
+.time-slot__adjacent-slots {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.time-slot__adjacent-option {
+  padding: var(--space-xs) var(--space-md);
+  background: var(--color-pill-bg);
+  border-radius: var(--radius-pill);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  transition: background var(--transition-fast);
+}
+
+.time-slot__adjacent-option:hover {
+  background: var(--color-hover-bg);
+}

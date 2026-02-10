@@ -1,0 +1,88 @@
+.date-selection {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-top: var(--space-lg);
+}
+
+.date-selection__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-circle);
+  background: var(--color-pill-bg);
+  flex-shrink: 0;
+  transition: background var(--transition-fast);
+}
+
+.date-selection__arrow:hover {
+  background: var(--color-hover-bg);
+}
+
+.date-selection__scroller {
+  display: flex;
+  gap: var(--space-sm);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  padding: var(--space-sm) 0;
+}
+
+.date-selection__scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.date-selection__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  height: 88px;
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  background: var(--color-pill-bg);
+  scroll-snap-align: center;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+  gap: 2px;
+}
+
+.date-selection__card:hover:not(:disabled) {
+  background: var(--color-hover-bg);
+  transform: scale(1.05);
+}
+
+.date-selection__card:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.date-selection__card--closed {
+  background: var(--color-sunday-bg);
+  color: var(--color-disabled);
+}
+
+.date-selection__day {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.date-selection__number {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.date-selection__month {
+  font-size: 10px;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.03em;
+}
+
+.date-selection__card--closed .date-selection__month {
+  color: var(--color-disabled);
+}
